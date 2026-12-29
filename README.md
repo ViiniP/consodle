@@ -1,14 +1,12 @@
 # Consodle
 
-Jogo de navegador inspirado no formato DLE, com temática de consoles e videogames portáteis. A proposta é descobrir o console secreto a partir das características reveladas a cada palpite.
+[Abrir a interface](https://viinip.github.io/consodle/) · [Ver os protótipos](prints-prototipo) · [Explorar o CSS](css)
 
-O Consodle é um projeto pessoal de estudo e portfólio, desenvolvido com HTML, CSS e JavaScript puro. O objetivo é construir uma experiência simples, visualmente consistente e acessível, com publicação na internet ao final do desenvolvimento.
+Protótipo de um jogo de adivinhação de consoles e portáteis. A ideia é descobrir o modelo secreto comparando as características de cada palpite.
 
 ## Status do projeto
 
-Em desenvolvimento. A etapa atual é a construção da interface com HTML e CSS, baseada em um protótipo criado no Figma.
-
-A página já contém a logo, a chamada do jogo, o campo de palpite, o botão de envio e a legenda dos indicadores. A busca, a comparação de consoles e o controle da partida ainda serão implementados em JavaScript; o formulário atual ainda não executa o jogo.
+A interface foi desenhada no Figma e implementada em HTML e CSS. A demonstração apresenta a identidade visual, o campo de palpite e a legenda das pistas. A busca, a comparação de consoles e o controle da partida em JavaScript ainda estão em desenvolvimento.
 
 ## Como o jogo vai funcionar
 
@@ -82,14 +80,13 @@ consodle/
 │   ├── main.css
 │   ├── form.css
 │   └── legend.css
-├── js/
 └── prints-prototipo/
     ├── Desktop - 1.png
     ├── Desktop - 2.png
     └── Desktop - 3.png
 ```
 
-O arquivo `css/index.css` reúne as importações dos estilos. As variáveis e regras gerais ficam em `global.css`, enquanto os demais arquivos cuidam das áreas da interface. A pasta `js/` está reservada para a implementação da lógica.
+O arquivo `css/index.css` reúne as importações dos estilos. As variáveis e regras gerais ficam em `global.css`, enquanto os demais arquivos cuidam das áreas da interface.
 
 ## Como visualizar localmente
 
@@ -109,6 +106,6 @@ Nesta etapa, não há dependências npm nem processo de build. As fontes são ca
 - [ ] Implementar o desafio diário, igual para todos, com um fuso definido.
 - [ ] Salvar o progresso da partida no navegador.
 - [ ] Revisar a acessibilidade e testar o fluxo completo.
-- [ ] Publicar o projeto na internet.
+- [x] Publicar a interface no GitHub Pages.
 
 Como a versão inicial será executada inteiramente no navegador, os dados e a resposta poderão ser inspecionados no código. Esse é um limite aceito para o escopo de estudo do projeto.
